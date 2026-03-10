@@ -1,0 +1,46 @@
+.gaming-news-page {
+  padding: 1rem;
+}
+
+.gaming-news-page h1 {
+  color: #00C853;
+}
+
+.gaming-news-page .date-inputs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.gaming-news-page .date-inputs input {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.gaming-news-page .news-list li {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-bottom: 1px solid #ccc;
+}
+
+.gaming-news-page .news-item h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.gaming-news-page .news-item p {
+  margin: 0.5rem 0;
+}
+
+.gaming-news-page .news-item a {
+  color: #00C853;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .gaming-news-page .date-inputs {
+    flex-direction: column;
+  }
+}

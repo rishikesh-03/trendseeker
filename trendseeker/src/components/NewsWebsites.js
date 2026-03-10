@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import './NewsWebsites.css';
 
-const newsWebsites = ['TOI', 'The Hindu', 'Indian Express', 'NDTV', 'India Today'];
+const newsWebsites = ['TOI', 'The Hindu', 'Indian Express', 'NDTV', 'India Today', 'IGN', 'GameSpot', 'Kotaku'];
 
 const NewsWebsites = () => {
   return (
